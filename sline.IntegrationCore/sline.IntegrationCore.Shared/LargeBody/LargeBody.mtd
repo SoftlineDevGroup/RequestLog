@@ -87,12 +87,12 @@
   "NeedWriteHistory": true,
   "OperationsClass": "",
   "Overridden": [
-    "NeedWriteHistory",
-    "IsVisible",
+    "CanBeUsedInIntegration",
     "HideFromCreationArea",
     "HideFromNavigationEditorCreationArea",
     "IsAutoCreated",
-    "CanBeUsedInIntegration"
+    "IsVisible",
+    "NeedWriteHistory"
   ],
   "Properties": [
     {
@@ -102,8 +102,8 @@
       "IsAncestorMetadata": true,
       "IsEnabled": false,
       "Overridden": [
-        "IsRequired",
-        "IsEnabled"
+        "IsEnabled",
+        "IsRequired"
       ]
     },
     {

@@ -1284,7 +1284,7 @@
   "SharedAssemblyName": "sline.IntegrationCore.Shared",
   "SharedNamespace": "sline.IntegrationCore.Shared",
   "SpecialFolders": [],
-  "Version": "26.2.0.0",
+  "Version": "26.3.0.0",
   "Widgets": [],
   "Versions": [
     {

@@ -176,12 +176,12 @@
   "ListViewUuid": "f096bbaa-8b0c-4f8a-89da-2106c41e50e8",
   "OperationsClass": "",
   "Overridden": [
-    "IsVisible",
+    "CanBeUsedInIntegration",
     "HideFromCreationArea",
     "HideFromNavigationEditorCreationArea",
     "IsAutoCreated",
     "IsStatusEnabled",
-    "CanBeUsedInIntegration"
+    "IsVisible"
   ],
   "PublicStructures": [],
   "ResourcesKeys": [

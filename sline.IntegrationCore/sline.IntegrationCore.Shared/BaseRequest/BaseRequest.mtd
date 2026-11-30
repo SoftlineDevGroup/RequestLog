@@ -141,9 +141,9 @@
   "ListViewUuid": "265978df-7adb-45f9-9210-cd9e418e3807",
   "OperationsClass": "",
   "Overridden": [
-    "IsVisible",
+    "CanBeUsedInIntegration",
     "HideFromCreationArea",
-    "CanBeUsedInIntegration"
+    "IsVisible"
   ],
   "Properties": [
     {

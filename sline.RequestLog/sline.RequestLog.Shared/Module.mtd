@@ -32,20 +32,22 @@
   "IsolatedAssemblyName": "sline.RequestLog.Isolated",
   "IsolatedNamespace": "sline.RequestLog.Isolated",
   "OrderedSpecialFolders": [],
+  "OverrideSuffix": "sline",
   "PublicStructures": [],
   "ResourceInterfaceAssemblyName": "Sungero.Domain.Interfaces",
   "ResourceInterfaceNamespace": "sline.RequestLog",
+  "ResourcesKeys": [],
   "ServerAssemblyName": "sline.RequestLog.Server",
   "ServerNamespace": "sline.RequestLog.Server",
   "SharedAssemblyName": "sline.RequestLog.Shared",
   "SharedNamespace": "sline.RequestLog.Shared",
   "SpecialFolders": [],
-  "Version": "26.2.0.0",
+  "Version": "26.3.0.0",
   "Widgets": [],
   "Versions": [
     {
       "Type": "SolutionMetadata",
-      "Number": 12
+      "Number": 13
     },
     {
       "Type": "ModuleMetadata",

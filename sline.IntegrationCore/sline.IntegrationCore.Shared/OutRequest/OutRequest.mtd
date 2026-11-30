@@ -414,9 +414,9 @@
   "OperationsClass": "",
   "Overridden": [
     "CanBeUsedInIntegration",
-    "IsStatusEnabled",
     "HideFromCreationArea",
     "HideFromNavigationEditorCreationArea",
+    "IsStatusEnabled",
     "IsVisible"
   ],
   "Properties": [
@@ -438,11 +438,11 @@
       ],
       "IsAncestorMetadata": true,
       "Overridden": [
-        "Values",
+        "CanBeSearch",
         "IsRequired",
-        "IsVisibility",
         "IsShowedInList",
-        "CanBeSearch"
+        "IsVisibility",
+        "Values"
       ]
     },
     {
