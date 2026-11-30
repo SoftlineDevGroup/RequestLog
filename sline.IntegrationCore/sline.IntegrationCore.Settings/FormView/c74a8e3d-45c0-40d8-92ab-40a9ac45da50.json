@@ -1019,6 +1019,7 @@
             "OriginEntityTypeGuid": "2b29e704-2e3b-4edd-afb5-3415cf02e29c",
             "Index": 5200000,
             "ContextMenuIndex": null,
+            "ContextMenuParentGroupId": null,
             "ParentId": "f3b0ddcd-9d1e-4ca3-8780-695ae25a9e8b",
             "IsVisible": true,
             "IsMain": null,

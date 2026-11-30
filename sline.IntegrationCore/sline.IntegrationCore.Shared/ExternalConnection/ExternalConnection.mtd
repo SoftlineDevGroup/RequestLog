@@ -146,9 +146,9 @@
   "ListViewUuid": "dbed8f73-7bea-4f73-a684-c783bb8a33ac",
   "OperationsClass": "",
   "Overridden": [
-    "IsVisible",
     "CanBeUsedInIntegration",
-    "IsStatusEnabled"
+    "IsStatusEnabled",
+    "IsVisible"
   ],
   "Properties": [
     {
@@ -157,9 +157,9 @@
       "Name": "Status",
       "IsAncestorMetadata": true,
       "Overridden": [
+        "CanBeSearch",
         "IsShowedInList",
-        "IsVisibility",
-        "CanBeSearch"
+        "IsVisibility"
       ]
     },
     {

@@ -503,6 +503,7 @@
             "OriginEntityTypeGuid": "73848fb7-b4fe-4343-8ce3-80b5e83b6a9a",
             "Index": 5300000,
             "ContextMenuIndex": null,
+            "ContextMenuParentGroupId": null,
             "ParentId": "f3b0ddcd-9d1e-4ca3-8780-695ae25a9e8b",
             "IsVisible": true,
             "IsMain": null,
